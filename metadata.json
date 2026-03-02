@@ -1,0 +1,5 @@
+{
+  "name": "PulseTrack",
+  "description": "A health monitoring app that tracks steps and heart rate via Google Fit, includes a workout timer, and links with Spotify for workout music.",
+  "requestFramePermissions": []
+}
