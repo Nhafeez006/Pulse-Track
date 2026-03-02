@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { Play, Pause, Square, Activity, Heart, Footprints, Music, Settings, Info } from 'lucide-react';
+import { Analytics } from '@vercel/analytics/react';
 
 export default function App() {
   const [spotifyToken, setSpotifyToken] = useState<string | null>(null);
@@ -373,6 +374,7 @@ export default function App() {
         </div>
 
       </div>
+      <Analytics />
     </div>
   );
 }
